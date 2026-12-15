@@ -1,0 +1,5 @@
+model,AUC,AUC_no_duplicates,accuracy,good_wines_found,false_alarms
+Bagging,0.955,0.931,0.921,38 of 65,11
+RandomForest,0.954,0.928,0.912,33 of 65,10
+SLM zero-shot,0.546,0.598,0.865,0 of 65,0
+SLM 4-shot,0.779,0.786,0.856,27 of 65,31
